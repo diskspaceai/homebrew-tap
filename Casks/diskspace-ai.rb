@@ -1,6 +1,6 @@
 cask "diskspace-ai" do
-  version "1.0.27"
-  sha256 "081d1d31ec58474e58c3d4fb958ae521d4cf172ac6ec1c408f4d2671492dc03e"
+  version "1.0.28"
+  sha256 "7f0ef325c336db94b631e0cc35fdb8e060afccbaa1395558a3f355b8903678c6"
 
   url "https://diskspaceai.com/actualizaciones/DiskSpaceAI-#{version}.zip"
   name "DiskSpace AI"
